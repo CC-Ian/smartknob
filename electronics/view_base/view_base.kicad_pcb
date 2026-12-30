@@ -6272,7 +6272,7 @@
 				)
 			)
 		)
-		(property "LCSC" "N/A"
+		(property "LCSC" "C5196961"
 			(at 0 0 45)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7732,7 +7732,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2856764, or C3003196"
+		(property "LCSC" "C2856764"
 			(at 200 200 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -13766,6 +13766,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C2913206"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "27a3ba21-8912-4cc0-a595-6026cb6b2237")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "ESP32?S*MINI?1")
 		(path "/542acad6-3a7b-438a-b288-e98babb59817")
 		(sheetname "/")
@@ -14917,6 +14929,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C19702"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "f0eb4f8f-166e-4ade-b4b2-af99d3f6cf44")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/ce2cfe2c-9805-47fb-906d-9cf0ee9facde")
 		(sheetname "/")
@@ -15129,7 +15153,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C6186, C35879, or others"
+		(property "LCSC" "C6186"
 			(at 224 271 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -15444,6 +15468,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "10d2facf-0215-4f93-9726-83dc8badf24b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C38066"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "22ccc77e-58cb-4bc1-ac5d-a04c00d19d66")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17855,6 +17891,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C3235557"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "ce518046-6982-418f-9bec-de1aaf620c37")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "SOT?5?3*")
 		(path "/1abff256-9af9-4341-966d-e25ccc31d960")
 		(sheetname "/")
@@ -18474,6 +18522,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C495946"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "b02ba50a-f9d6-436c-9217-b401320952fc")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/2fc8ed75-c366-42f2-b14b-1c5d8ad43dcc")
 		(sheetname "/")
 		(sheetfile "view_base.kicad_sch")
@@ -18566,6 +18626,18 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C495946"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "f0e22d44-cd1e-4e42-a8e6-c96a4a1ea34c")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -21651,6 +21723,18 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "LCSC" "C21189"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "adde999f-2566-4141-b0dd-9308dd11cf25")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(property ki_fp_filters "R_*")

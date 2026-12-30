@@ -16,7 +16,8 @@ electronics/*/*backups
 **/proprietary/*.step
 
 # PlatformIO
-.pio/
+.pio
+.vscode
 
 # General build outputs
 build/
